@@ -28,4 +28,4 @@ app.add_middleware(
 app.include_router(attendance_apis.router)
  
 if __name__ == "__main__":
-    uvicorn.run("main:app",host="0.0.0.0", port=6997, reload=True)
+    uvicorn.run("main:app",host="0.0.0.0", port=6998, reload=True)
