@@ -42,7 +42,7 @@ def is_within_allowed_distance(lat, lon):
         office_coords = (OFFICE_LAT, OFFICE_LON)
         current_coords = (float(lat), float(lon))  # Ensure float
         distance = geodesic(office_coords, current_coords).km
-        return distance <= ALLOWED_DISTANCE_KM, distance
+        return float(distance) <= ALLOWED_DISTANCE_KM
         # office_coords = (OFFICE_LAT, OFFICE_LON)
         # current_coords = (lat, lon)
         # distance = geodesic(office_coords, current_coords).km
